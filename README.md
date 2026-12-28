@@ -33,10 +33,10 @@ Good data should also be good value. I treat cost as a design choice, right next
 
 ## 🧰 My toolkit
 
-<img src="Assets/toolkit.svg" alt="Donut chart of the tools I list, by area" width="100%" />
+<img src="Assets/toolkit.svg" alt="Donut chart of my 13 core tools, by area" width="100%" />
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,scala,r,go,postgres,mysql,mongodb,redis,azure,gcp,pytorch,tensorflow,git,github&perline=14" alt="Python, Scala, R, Go, PostgreSQL, MySQL, MongoDB, Redis, Azure, Google Cloud, PyTorch, TensorFlow, Git, GitHub" />
+  <img src="https://skillicons.dev/icons?i=python,scala,postgres,azure,gcp,sklearn" alt="Python, Scala, PostgreSQL, Azure, Google Cloud, scikit-learn" />
 </p>
 
 ## 📊 GitHub stats
