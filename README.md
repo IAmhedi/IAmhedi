@@ -11,11 +11,13 @@
 
 <img align="right" src="Assets/terminal.svg" alt="Terminal running a data pipeline: bronze, silver, gold, BI, AI, budget and coffee" width="300" />
 
-- 👨‍💻 **Data Engineer** who likes clean, reliable pipelines
-- 🧠 Always learning something new
-- 🥅 Goal: contribute more to open source
+- 👨‍💻 **Data Engineer** with 5+ years of experience
+- 🏗️ I build **pipelines** and design **data platforms**
+- ⚡ Proudest of making slow pipelines **fast**
+- 💰 I bring **cloud costs** down
+- 🤖 I get data ready for **AI**
+- 🤝 Open to **freelance projects**: [email me](mailto:mineouihedi@gmail.com)
 - 🎮 Off the clock: gaming and movies 🍿
-- 💬 Ask me about SQL, Spark or Airflow
 
 <br clear="both" />
 
