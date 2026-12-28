@@ -5,8 +5,6 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/hedi-mineoui-a05242201/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
   <a href="mailto:mineouihedi@gmail.com"><img src="https://img.shields.io/badge/Email-C5221F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.kaggle.com/captainhedimineoui"><img src="https://img.shields.io/badge/Kaggle-1277A8?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
-  <a href="https://stackoverflow.com/users/20674552/hedi-mineoui"><img src="https://img.shields.io/badge/Stack_Overflow-B8510D?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="Stack Overflow" /></a>
 </p>
 
 ## 🚀 About me
