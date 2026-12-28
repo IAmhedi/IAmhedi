@@ -9,7 +9,7 @@
 
 ## 🚀 About me
 
-<img align="right" src="Assets/data-small.gif" alt="Data, data everywhere meme" width="300" />
+<img align="right" src="Assets/terminal.svg" alt="Terminal running a data pipeline: bronze, silver, gold, BI, AI, budget and coffee" width="300" />
 
 - 👨‍💻 **Data Engineer** who likes clean, reliable pipelines
 - 🧠 Always learning something new
