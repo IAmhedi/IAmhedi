@@ -28,7 +28,6 @@
 A complete data platform for German electricity prices, from raw data to dashboard and forecast.
 
 - 🔎 **What it found:** the cheapest hour moved from 03:00 in 2019 to 13:00 in 2026
-- 🤖 **What it predicts:** the next day's prices, with a 34% lower error than the best simple guess
 - 💰 **What it would cost:** about €25 a month in the cloud, instead of €1,230 on a large managed platform
 
 **[See the project →](https://github.com/IAmhedi/energy-lakehouse)** Built with Python, Spark, Airflow, PostgreSQL, Docker and Power BI.
